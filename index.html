@@ -1,10 +1,254 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <title>Hola Mundo</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111214">
+  <meta name="description" content="Política de privacidad de OpenCircuit. Conoce cómo se utiliza, almacena y comparte la información en la aplicación.">
+  <title>Política de privacidad | OpenCircuit</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101113;
+      --panel: #191b1f;
+      --panel-2: #202329;
+      --text: #f4f4f5;
+      --muted: #b0b4bd;
+      --red: #e53935;
+      --red-dark: #a91f22;
+      --line: rgba(255,255,255,.10);
+      --max: 900px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 50% -15%, rgba(229,57,53,.18), transparent 42%),
+        linear-gradient(180deg, #141518 0%, var(--bg) 420px);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.7;
+    }
+    a { color: #ff7772; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { width: min(var(--max), calc(100% - 36px)); margin: 0 auto; }
+    header { padding: 54px 0 34px; text-align: center; }
+    .logo {
+      display: block;
+      width: min(250px, 70vw);
+      max-height: 150px;
+      object-fit: contain;
+      margin: 0 auto 22px;
+      filter: drop-shadow(0 12px 30px rgba(229,57,53,.13));
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border: 1px solid rgba(229,57,53,.35);
+      border-radius: 999px;
+      color: #ff8b86;
+      background: rgba(229,57,53,.08);
+      font-size: .76rem;
+      font-weight: 750;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 18px 0 8px;
+      font-size: clamp(2rem, 5vw, 3.15rem);
+      line-height: 1.1;
+      letter-spacing: -.045em;
+    }
+    .subtitle { margin: 0; color: var(--muted); font-size: 1.02rem; }
+    .updated { margin-top: 14px; color: #858b96; font-size: .88rem; }
+    main { padding: 12px 0 64px; }
+    .intro {
+      padding: 24px 26px;
+      margin: 0 0 22px;
+      border: 1px solid rgba(229,57,53,.24);
+      border-left: 4px solid var(--red);
+      border-radius: 14px;
+      background: linear-gradient(120deg, rgba(229,57,53,.10), rgba(255,255,255,.025));
+    }
+    .intro strong { color: #fff; }
+    .content {
+      padding: clamp(22px, 4vw, 38px);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(25,27,31,.94);
+      box-shadow: 0 18px 55px rgba(0,0,0,.22);
+    }
+    section { padding: 0 0 24px; margin: 0 0 24px; border-bottom: 1px solid var(--line); }
+    section:last-child { padding-bottom: 0; margin-bottom: 0; border: 0; }
+    h2 {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin: 0 0 12px;
+      font-size: 1.22rem;
+      line-height: 1.35;
+      letter-spacing: -.015em;
+    }
+    .num { color: var(--red); font-size: .82rem; font-weight: 800; letter-spacing: .08em; }
+    p { margin: 0 0 12px; color: #d4d6db; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 10px 0 12px; padding-left: 22px; color: #d4d6db; }
+    li { padding: 3px 0; }
+    .note {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 11px;
+      background: var(--panel-2);
+      color: #c8cbd2;
+      font-size: .94rem;
+    }
+    .contact {
+      padding: 22px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(229,57,53,.16), rgba(229,57,53,.045));
+      border: 1px solid rgba(229,57,53,.25);
+    }
+    .contact .email { display: inline-block; margin-top: 5px; font-weight: 700; }
+    footer { padding: 0 0 36px; text-align: center; color: #818792; font-size: .85rem; }
+    footer strong { display: block; margin-bottom: 4px; color: #c5c8ce; letter-spacing: .08em; }
+    @media (max-width: 560px) {
+      header { padding-top: 36px; }
+      .intro { padding: 19px; }
+      .content { border-radius: 14px; }
+      h2 { font-size: 1.1rem; }
+    }
+  </style>
 </head>
 <body>
-    <h1>Hola Mundo</h1>
+  <header class="wrap">
+    <img class="logo" src="img/opencircuit.png" alt="OpenCircuit" />
+    <div class="eyebrow">Privacidad y transparencia</div>
+    <h1>Política de privacidad</h1>
+    <p class="subtitle">Conoce cómo OpenCircuit utiliza y protege tu información.</p>
+    <p class="updated">Última actualización: 29 de noviembre de 2026</p>
+  </header>
+
+  <main class="wrap">
+    <div class="intro">
+      <strong>Nuestra filosofía:</strong> OpenCircuit está diseñada para que sus funciones principales se utilicen localmente, sin cuentas en línea ni un servidor central que administre perfiles o carreras. Algunas funciones, como las carreras en salas locales y la descarga inicial de mapas, sí requieren intercambios de información que se explican en esta política.
+    </div>
+
+    <article class="content">
+      <section id="introduccion">
+        <h2><span class="num">01</span> Introducción</h2>
+        <p>OpenCircuit es una aplicación para crear y registrar circuitos, seguir recorridos, medir tiempos y participar en carreras locales entre dispositivos.</p>
+        <p>Esta Política de Privacidad explica qué información utiliza la aplicación, dónde se procesa y en qué circunstancias puede comunicarse a otros dispositivos o a proveedores de servicios.</p>
+      </section>
+
+      <section id="datos-locales">
+        <h2><span class="num">02</span> Información almacenada en el dispositivo</h2>
+        <p>OpenCircuit permite crear perfiles locales y guardar información necesaria para utilizar sus funciones. Esta información puede incluir:</p>
+        <ul>
+          <li>Perfiles y nombres de usuario locales.</li>
+          <li>Circuitos creados y sus configuraciones.</li>
+          <li>Registros de recorridos y tiempos.</li>
+          <li>Información necesaria para preparar y desarrollar carreras.</li>
+        </ul>
+        <p>Estos datos se guardan en el almacenamiento de la aplicación en el dispositivo. Esta versión no utiliza un sistema de cuentas en línea ni un servidor central de OpenCircuit para almacenar o administrar perfiles y resultados.</p>
+      </section>
+
+      <section id="ubicacion">
+        <h2><span class="num">03</span> Ubicación GPS</h2>
+        <p>OpenCircuit utiliza la ubicación precisa del dispositivo para registrar recorridos y actualizar la posición del competidor durante una actividad de carrera.</p>
+        <p>Cuando una función de seguimiento está activa, la aplicación puede continuar accediendo a la ubicación en segundo plano, incluso si se minimiza o la pantalla está apagada. Esto permite mantener el registro de una actividad que el usuario ha iniciado.</p>
+        <p>La ubicación se utiliza para las funciones de recorridos y competencia. No se utiliza para publicidad, creación de perfiles publicitarios ni analítica de comportamiento.</p>
+      </section>
+
+      <section id="carreras-locales">
+        <h2><span class="num">04</span> Carreras locales y comunicación entre dispositivos</h2>
+        <p>OpenCircuit ofrece carreras en salas locales mediante Google Nearby Connections, una tecnología que permite conectar dispositivos cercanos sin que la carrera dependa de un servidor central de OpenCircuit.</p>
+        <p>Cuando una persona se une voluntariamente a una sala y participa en una carrera, su posición puede compartirse en tiempo real con los demás dispositivos que forman parte de esa misma sala. La información de posición se utiliza para mostrar a los participantes durante la competencia.</p>
+        <ul>
+          <li>El intercambio se limita a los dispositivos que participan en la sala local.</li>
+          <li>La posición se comparte para el funcionamiento de la carrera, no para publicidad o analítica.</li>
+          <li>OpenCircuit no envía estas posiciones a un servidor central propio.</li>
+          <li>La posición puede ser visible para los demás integrantes de la sala mientras se desarrolla la sesión.</li>
+        </ul>
+        <p>Fuera de estas sesiones, la aplicación no ofrece una función para que otros usuarios sigan la ubicación del dispositivo.</p>
+        <p>Nearby Connections puede utilizar los recursos de conectividad del dispositivo —por ejemplo, Bluetooth y Wi-Fi— para descubrir dispositivos cercanos y establecer la comunicación. El funcionamiento concreto depende de la versión de Android, los permisos concedidos y las capacidades del dispositivo.</p>
+      </section>
+
+      <section id="mapas">
+        <h2><span class="num">05</span> Descarga de mapas y servicios externos</h2>
+        <p>OpenCircuit permite descargar archivos de mapas para utilizarlos posteriormente sin conexión a Internet. Los archivos se obtienen desde un servicio de alojamiento de objetos operado mediante Cloudflare R2.</p>
+        <p>Al solicitar una descarga, el proveedor de alojamiento puede recibir información técnica necesaria para atender la conexión y entregar el archivo, como la dirección IP, la fecha y hora de la solicitud y datos técnicos de la conexión. El tratamiento de esa información se rige también por las políticas del proveedor.</p>
+        <p>Una vez descargados y disponibles en el dispositivo, los mapas pueden utilizarse sin mantener una conexión a Internet para acceder a esos archivos.</p>
+      </section>
+
+      <section id="publicidad">
+        <h2><span class="num">06</span> Publicidad, compras y analítica</h2>
+        <p>Esta versión de OpenCircuit:</p>
+        <ul>
+          <li>No incorpora anuncios publicitarios.</li>
+          <li>No incluye suscripciones ni compras integradas.</li>
+          <li>No integra herramientas de analítica de comportamiento.</li>
+          <li>No utiliza la ubicación para publicidad ni seguimiento publicitario.</li>
+        </ul>
+      </section>
+
+      <section id="comparticion">
+        <h2><span class="num">07</span> Compartición de información</h2>
+        <p>OpenCircuit no vende ni alquila información personal de sus usuarios.</p>
+        <p>Los datos de perfiles, circuitos y registros guardados localmente no se envían a un servidor central de OpenCircuit para administrar cuentas o resultados. La excepción funcional de intercambio entre usuarios es la información necesaria para participar en una carrera local, tal como se describe en la sección 4.</p>
+        <p>Los proveedores externos mencionados en esta política pueden procesar información técnica necesaria para prestar sus servicios, de acuerdo con sus propias políticas y condiciones.</p>
+      </section>
+
+      <section id="seguridad">
+        <h2><span class="num">08</span> Seguridad y conservación</h2>
+        <p>La información guardada por OpenCircuit se conserva en el almacenamiento de la aplicación en el dispositivo. Su protección depende, entre otros factores, de los mecanismos de seguridad de Android y de las medidas de seguridad configuradas por el usuario en su dispositivo.</p>
+        <p>La información local permanece hasta que el usuario la elimina, borra los datos de la aplicación, desinstala la aplicación o se ve afectada por otra operación del dispositivo o del sistema.</p>
+      </section>
+
+      <section id="eliminacion">
+        <h2><span class="num">09</span> Eliminación de información</h2>
+        <p>El usuario puede eliminar los datos locales de OpenCircuit desde los ajustes de Android, utilizando la opción para borrar el almacenamiento o los datos de la aplicación. La desinstalación también puede eliminar los datos locales.</p>
+        <p>La conservación o restauración de copias de seguridad depende de la configuración de Android y de los servicios de respaldo habilitados en el dispositivo.</p>
+        <p>Esta versión no tiene cuentas en línea ni un repositorio central de perfiles de usuario de OpenCircuit que requiera una solicitud de eliminación en nuestros servidores.</p>
+      </section>
+
+      <section id="menores">
+        <h2><span class="num">10</span> Privacidad de menores</h2>
+        <p>OpenCircuit no está diseñada específicamente para menores de edad ni busca recopilar deliberadamente información personal de menores. Si consideras que un menor nos ha proporcionado información personal a través de un canal de contacto, puedes escribirnos al correo indicado en esta política.</p>
+      </section>
+
+      <section id="terceros">
+        <h2><span class="num">11</span> Servicios de terceros</h2>
+        <p>Para determinadas funciones, OpenCircuit utiliza tecnologías o infraestructura proporcionadas por terceros:</p>
+        <ul>
+          <li><strong>Google Nearby Connections:</strong> comunicación entre dispositivos cercanos durante las carreras locales.</li>
+          <li><strong>Cloudflare R2:</strong> alojamiento y entrega de archivos de mapas descargables.</li>
+        </ul>
+        <p>El uso de estos servicios puede estar sujeto a las políticas de privacidad de sus respectivos proveedores. Puedes consultar la información de <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacidad de Google</a> y la <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Política de privacidad de Cloudflare</a>.</p>
+      </section>
+
+      <section id="cambios">
+        <h2><span class="num">12</span> Cambios en esta política</h2>
+        <p>Esta Política de Privacidad puede actualizarse si cambian las funciones de OpenCircuit, los servicios utilizados o la forma en que se trata la información. La versión vigente estará disponible en esta misma página e indicará su fecha de actualización.</p>
+      </section>
+
+      <section id="contacto">
+        <h2><span class="num">13</span> Contacto</h2>
+        <div class="contact">
+          <p>Si tienes preguntas, comentarios o solicitudes relacionadas con esta Política de Privacidad o el tratamiento de información en OpenCircuit, puedes contactar al desarrollador:</p>
+          <p><strong>Aplicación:</strong> OpenCircuit<br>
+          <strong>Desarrollador:</strong> Manuel Anaya Vázquez</p>
+          <a class="email" href="mailto:manuel.anaya.vazquez@gmail.com">manuel.anaya.vazquez@gmail.com</a>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="wrap">
+    <strong>OPENCIRCUIT</strong>
+    Compite. Conecta. Avanza.
+  </footer>
 </body>
-</html>   
+</html>
